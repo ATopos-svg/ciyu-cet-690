@@ -12,6 +12,10 @@
 
 进度保存在当前浏览器设备上。在“概览”里导出 JSON 备份，传到另一台设备后导入即可。当前版本没有自动跨设备同步。清除浏览器数据会清除本地进度，请定期备份。
 
+## 1.2.1
+
+全词库 1,604 个不同单词分为 401、401、401、401 四份。1.2.0 已收录的分组词保持原来的归属，旧队列会在原进度后补齐扩入的单词。
+
 ## 1.2.0
 
 本次截图新增 494 个不同单词，依次分成 124、124、123、123 词四份。加上原词库共 1,559 个不同词。各份单独保存轮次、自评、到期时间和不熟清单。从卡片上方可以导出本轮点过“有点模糊”或“没想起来”的单词及释义（UTF-8 文本），或单独重开本份。学习日历、累计学习、手动星标和原词册进度随覆盖升级保留。
@@ -73,5 +77,5 @@ python -m http.server 8765 --directory .
 
 - 第三轮新增释义、部分搭配和音标来自 [ECDICT](https://github.com/skywind3000/ECDICT)，[MIT 许可](ECDICT-LICENSE.txt)。部分构词与搭配经过补写。
 - 英文例句部分自编，部分取自 [Tatoeba](https://tatoeba.org/en/downloads)（[CC BY 2.0 France](https://creativecommons.org/licenses/by/2.0/fr/)）。词卡标注句子编号和贡献者。中文包括 [ManyThings](https://www.manythings.org/anki/) 双语语料、参考译文和自编翻译。
-- 1,340 张词卡采用美国录音者 [Charles Kelly（CK）](https://www.manythings.org/tatoeba/) 的原始 MP3，依据 [CC BY-NC-ND 3.0](https://creativecommons.org/licenses/by-nc-nd/3.0/) 提供个人非商业学习使用。每条录音对应的数据中包含 Tatoeba 句子编号和音频编号，下载原文件可使用 https://tatoeba.org/en/audio/download/ 加音频编号。
-- 其余 219 条例句由 [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) 的美式音色 af_heart 合成。新增单词的单词级发音使用有道美式读音。安卓内置音频，网页版可在设置中下载离线发音。
+- 1,381 张词卡采用美国录音者 [Charles Kelly（CK）](https://www.manythings.org/tatoeba/) 的原始 MP3，依据 [CC BY-NC-ND 3.0](https://creativecommons.org/licenses/by-nc-nd/3.0/) 提供个人非商业学习使用。每条录音对应的数据中包含 Tatoeba 句子编号和音频编号，下载原文件可使用 https://tatoeba.org/en/audio/download/ 加音频编号。
+- 其余 223 条例句由 [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) 的美式音色 af_heart 合成。新增单词的单词级发音使用有道美式读音。安卓内置音频，网页版可在设置中下载离线发音。
